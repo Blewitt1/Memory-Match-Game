@@ -48,4 +48,8 @@ html, body {
   padding: 0;
   overflow: hidden;
   font-family: Arial, Helvetica, sans-serif;
+  height: 100%;
+}
+#root {
+  min-height: 100vh;
 }
