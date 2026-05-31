@@ -91,7 +91,7 @@ const MemoryMatch = () => {
 
   return (
     <div className='page'>
-      <p stu>Time: {time.toFixed(1)}</p>
+      <h1>Time: {time.toFixed(1)}</h1>
     <div className='card-container'>
         <div className='cards'>
         <ul>
